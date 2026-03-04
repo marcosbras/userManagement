@@ -1,0 +1,28 @@
+Criar usuário
+curl -Method POST -Uri http://localhost:3001/api/users -ContentType application/json -Body '{"name":"Ana","email":"ana@example.com"}'
+
+Listar Usuário
+curl http://localhost:3001/api/users
+
+Buscar Usuário por id
+curl http://localhost:3001/api/users/1
+
+Atualizar
+curl -Method PUT -Uri http://localhost:3001/api/users/1 -ContentType application/json -Body '{"name":"Ana Silva"}'
+
+Delete
+curl -Method DELETE http://localhost:3001/api/users/1
+
+…or create a new repository on the command line
+echo "# curso-tecnico" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/marcosbras/curso-tecnico.git
+git push -u origin main
+
+…or push an existing repository from the command line
+git remote add origin https://github.com/marcosbras/curso-tecnico.git
+git branch -M main
+git push -u origin main
